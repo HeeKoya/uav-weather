@@ -1,0 +1,10 @@
+data/
+models/
+models_test/
+*.csv
+!results/*.csv
+*.pkl
+__pycache__/
+*.pyc
+.venv/
+*.log
